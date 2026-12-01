@@ -1276,6 +1276,7 @@ domain:geller-pa.googleapis.com
 domain:gemini.google
 domain:gemini.google.com
 domain:gemini.gstatic.com
+domain:gemma.ai
 domain:generativeai.google
 domain:generativelanguage.googleapis.com
 domain:gerritcodereview.com
@@ -3150,6 +3151,7 @@ full:as-dash-uk-live.akamaized.net
 full:as-hls-uk-live.akamaized.net
 full:audio-ak-spotify-com.akamaized.net
 full:audio4-ak-spotify-com.akamaized.net
+full:aurora-customization-usw2.lithium.com
 full:avail.googleflights.net
 full:azuremigrate.download.prss.microsoft.com
 full:azuremigratetest.download.prss.microsoft.com

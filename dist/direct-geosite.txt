@@ -1571,6 +1571,7 @@ domain:chsi.com.cn
 domain:chuanbaoguancha.cn
 domain:chuanke.com
 domain:chuapp.com
+domain:chunithm.wahlap.com
 domain:cib-fund.com.cn
 domain:cib.com.cn
 domain:cibn.cc
@@ -4030,6 +4031,7 @@ domain:mahjongcup.net
 domain:maiche.com
 domain:mail4399.com
 domain:maimai.cn
+domain:maimai.wahlap.com
 domain:maimemo.com
 domain:maimemostatus.com
 domain:maindown4399.com
@@ -5469,6 +5471,7 @@ domain:tfcaijing.com
 domain:tfogc.com
 domain:tfzq.com
 domain:tgbus.com
+domain:tgk-wcaime.wahlap.com
 domain:tgovcloud.com
 domain:tgpro.top
 domain:tgprocs.net
@@ -5961,6 +5964,7 @@ domain:vxo7tu.com
 domain:vzuu.com
 domain:w.cnzz.com
 domain:wahaha.com.cn
+domain:wahlap.net
 domain:waifushangcheng.com
 domain:wali.com
 domain:wallstcn.com
